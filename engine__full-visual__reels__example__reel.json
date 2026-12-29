@@ -1,0 +1,40 @@
+{
+  "voice": {
+    "id": "FZkK3TvQ0pjyDmT8fzIW",
+    "name": "Bunty - Punchy, Crisp and Reel King",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.08
+  },
+  "lang": "hi-IN",
+  "style": "2.5d",
+  "theme": {
+    "motion": "measured",
+    "caption": {
+      "leadMs": 80,
+      "shadow": "0 2px 12px rgba(0,0,0,0.9), 0 0 4px rgba(0,0,0,0.7)",
+      "size": 66,
+      "lineHeight": 90
+    },
+    "marker": {
+      "style": "color",
+      "color": "#FFD60A",
+      "keyScale": 1.08
+    },
+    "grounds": {
+      "dark": {
+        "spoken": "#FFFFFF"
+      }
+    },
+    "font": {
+      "caption": "Poppins, sans-serif"
+    }
+  },
+  "chrome": {
+    "type": "none"
+  },
+  "progress": true,
+  "pace": [
+    3,
+    3.7
+  ]
+}

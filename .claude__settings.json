@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(sh scripts/bootstrap.sh)",
+      "Bash(node scripts/*)",
+      "Bash(node engine/*)",
+      "Bash(npx tsc *)",
+      "Bash(npx -y @elevenlabs/cli@1.8.0 onboard *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(.keyframes/bin/ffmpeg *)",
+      "Bash(.keyframes/bin/ffprobe *)"
+    ]
+  }
+}

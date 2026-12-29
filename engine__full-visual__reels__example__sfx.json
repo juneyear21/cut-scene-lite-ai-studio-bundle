@@ -1,0 +1,20 @@
+{
+  "sounds": {},
+  "cues": [
+    {"at": 0, "sound": "countryside", "db": -32},
+    {"at": 1.1, "sound": "swish", "db": -20},
+    {"at": 3.75, "sound": "whoosh", "db": -20},
+    {"at": 5.3, "sound": "set-down", "db": -15},
+    {"at": 8.85, "sound": "whoosh-fast", "db": -20},
+    {"at": 12.95, "sound": "snap", "db": -22},
+    {"at": 17.0, "sound": "drop", "db": -14},
+    {"at": 17.95, "sound": "drop", "db": -19},
+    {"at": 20.0, "sound": "swish", "db": -20},
+    {"at": 22.4, "sound": "whoosh", "db": -21},
+    {"at": 23.0, "sound": "countryside", "db": -32},
+    {"at": 29.0, "sound": "set-down", "db": -15},
+    {"at": 29.9, "sound": "whoosh", "db": -19},
+    {"at": 31.55, "sound": "swish", "db": -18},
+    {"at": 32.7, "sound": "thud", "db": -17}
+  ]
+}
